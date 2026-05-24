@@ -2,7 +2,7 @@
 Extremely simple program for backing up binary SM64 ROMs locally. Meant for people who procrastinate making backups.
 
 ## Usage
-![Image](https://i.imgur.com/mhZNCz0.png)
+![Image](https://i.imgur.com/gZaJ6mV.png)
 Select your desired ROM file using the topmost "Browse..." button. The one below is responsible for the folder you want the backups to be in. Upon pressing the "Backup!" button,
 text will appear on the left, signifying whether the operation went smoothly or not. In case of any error, a specific reason will show up in the error console below. Note that
 your .config file of the same name will also be copied.
